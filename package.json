@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "typescript": "latest",
+    "vite": "latest",
+    "phaser": "4.2.1"
+  },
+  "devDependencies": {}
+}
